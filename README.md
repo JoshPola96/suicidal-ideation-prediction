@@ -60,5 +60,5 @@ This project is created as part of the curriculum for the Machine Learning modul
 
 ## Contact
 
-Joshua Peter  
+Joshua Peter Polaprayil  
 Email: [josh19peter96@gmail.com](mailto:josh19peter96@gmail.com)
